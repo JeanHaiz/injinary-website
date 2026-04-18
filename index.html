@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Injinary — Open Source AI Apps, Powered by You</title>
+  <meta name="description" content="Control your AI spending, see real costs, and use or build open source AI-powered apps with full transparency.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-placeholder" aria-label="Injinary logo"><!-- logo goes here --></span>
+        <span class="logo-text">Injinary</span>
+      </a>
+      <div class="nav-links">
+        <a href="#problem">Why</a>
+        <a href="#users">For Users</a>
+        <a href="#builders">For Builders</a>
+        <a href="#marketplace">Marketplace</a>
+        <a href="#academy">Academy</a>
+        <a href="https://github.com" class="nav-cta">GitHub</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Open Source</div>
+      <h1 class="hero-title">
+        Open source AI apps<br>
+        <span class="hero-accent">— powered by you.</span>
+      </h1>
+      <p class="hero-sub">
+        For users: control your AI spending, approve every request, and use AI-powered apps on your terms.<br>
+        For builders: stop worrying about keys and infrastructure — just build.
+      </p>
+      <div class="hero-ctas">
+        <a href="#users" class="btn btn-primary">Use an App</a>
+        <a href="#builders" class="btn btn-secondary">Start Building</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><path d="M8 4v16m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </header>
+
+  <!-- PROBLEM -->
+  <section class="section section-problem" id="problem">
+    <div class="container">
+      <div class="problem-layout">
+        <div class="problem-headline">
+          <p class="section-label">The Problem</p>
+          <h2 class="problem-title">You're paying <span class="highlight">$30/month</span> for a <span class="highlight-alt">$2 wrapper.</span></h2>
+        </div>
+        <div class="problem-body">
+          <p>Most "AI-powered" SaaS apps are thin wrappers around the same APIs you could call yourself — but they hide that behind a subscription. You can't see what AI calls are being made, what they actually cost, or whether you're paying 10x markup for a prompt and a text box.</p>
+          <p class="problem-solution">Injinary makes AI costs <strong>transparent</strong>. Your wallet shows you the real cost of every AI request, in real time. And because apps are open source, there's nowhere to hide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COST COMPARISON VISUAL -->
+  <section class="section section-comparison">
+    <div class="container">
+      <div class="comparison-grid">
+        <div class="comparison-card comparison-before">
+          <div class="comparison-label">Typical SaaS</div>
+          <div class="comparison-price">$30<span>/mo</span></div>
+          <ul>
+            <li>Hidden AI costs</li>
+            <li>Opaque API usage</li>
+            <li>Vendor lock-in</li>
+            <li>Your keys on their servers</li>
+          </ul>
+        </div>
+        <div class="comparison-vs">vs</div>
+        <div class="comparison-card comparison-after">
+          <div class="comparison-label">With Injinary</div>
+          <div class="comparison-price">~$2<span>/mo</span></div>
+          <ul>
+            <li>Real provider prices</li>
+            <li>Every request visible</li>
+            <li>Switch providers anytime</li>
+            <li>Keys stay in your browser</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR USERS -->
+  <section class="section section-users" id="users">
+    <div class="container">
+      <p class="section-label">For Users</p>
+      <h2 class="section-title">See what AI actually costs.<br><span class="accent">Pay only that.</span></h2>
+      <p class="section-intro">Your AI Wallet connects directly to providers like OpenAI and Anthropic — at their prices, not a middleman's. When an app makes an AI request, you see exactly what it costs before it runs.</p>
+      <div class="features-grid">
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M16 10v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Real costs, not markup</h3>
+          <p>Pay provider prices directly. No subscriptions hiding a 15x markup.</p>
+        </div>
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="6" y="8" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 14h20M12 19h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Per-request transparency</h3>
+          <p>See the cost of every AI call. Know exactly where your money goes.</p>
+        </div>
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 6v4m0 12v4M6 16h4m12 0h4M9.17 9.17l2.83 2.83m8 8l2.83 2.83M22.83 9.17l-2.83 2.83m-8 8l-2.83 2.83" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Spending limits</h3>
+          <p>Cap costs per app, per provider, per month. Never get a surprise bill.</p>
+        </div>
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M12 16l3 3 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="6" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Approve what runs</h3>
+          <p>Control which types of requests each app can make. Your keys, your browser, your rules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR BUILDERS -->
+  <section class="section section-builders" id="builders">
+    <div class="container">
+      <p class="section-label">For Builders</p>
+      <h2 class="section-title">Build AI-powered apps<br><span class="accent">without the infrastructure headache.</span></h2>
+      <p class="section-intro">Your users bring their own AI through the wallet. No API keys to manage, no proxy servers to run, no billing to figure out. And because costs are transparent, users actually trust your app.</p>
+      <div class="builder-features">
+        <div class="builder-feature" data-reveal>
+          <div class="builder-feature-number">01</div>
+          <div class="builder-feature-content">
+            <h3>Drop-in SDK</h3>
+            <p>Add AI capabilities in a few lines of code. The wallet handles the rest.</p>
+          </div>
+        </div>
+        <div class="builder-feature" data-reveal>
+          <div class="builder-feature-number">02</div>
+          <div class="builder-feature-content">
+            <h3>Zero AI infrastructure</h3>
+            <p>No backend servers, no key management, no billing systems. Users handle their own keys and costs.</p>
+          </div>
+        </div>
+        <div class="builder-feature" data-reveal>
+          <div class="builder-feature-number">03</div>
+          <div class="builder-feature-content">
+            <h3>Trust through transparency</h3>
+            <p>Open source code + transparent costs = users who actually trust your app. No hidden margins.</p>
+          </div>
+        </div>
+        <div class="builder-feature" data-reveal>
+          <div class="builder-feature-number">04</div>
+          <div class="builder-feature-content">
+            <h3>Community-driven</h3>
+            <p>Ship apps the community can verify, fork, and contribute to. Build in the open.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETPLACE -->
+  <section class="section section-marketplace" id="marketplace">
+    <div class="container">
+      <div class="marketplace-layout">
+        <div class="marketplace-text">
+          <p class="section-label">Marketplace</p>
+          <h2 class="section-title">Discover. Share.<br><span class="accent">Remix.</span></h2>
+          <p>A growing collection of open source apps that plug into the AI Wallet. Browse what others have built, try apps instantly with your wallet, or publish your own creation for the community.</p>
+          <div class="marketplace-tags">
+            <span class="tag">Writing</span>
+            <span class="tag">Code</span>
+            <span class="tag">Research</span>
+            <span class="tag">Design</span>
+            <span class="tag">Data</span>
+            <span class="tag">Productivity</span>
+            <span class="tag">Education</span>
+            <span class="tag">Creative</span>
+          </div>
+        </div>
+        <div class="marketplace-visual">
+          <div class="app-card-stack">
+            <div class="app-card app-card-1">
+              <div class="app-card-dot"></div>
+              <div class="app-card-lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="app-card app-card-2">
+              <div class="app-card-dot"></div>
+              <div class="app-card-lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="app-card app-card-3">
+              <div class="app-card-dot"></div>
+              <div class="app-card-lines"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMY -->
+  <section class="section section-academy" id="academy">
+    <div class="container">
+      <div class="academy-layout">
+        <div class="academy-text">
+          <p class="section-label">Building Academy</p>
+          <h2 class="section-title">You don't need to be a coder<br><span class="accent">to build.</span></h2>
+          <p>The Academy is where anyone goes from idea to shipped app — guided projects, AI-assisted learning, and building blocks that do the heavy lifting.</p>
+        </div>
+        <div class="academy-steps">
+          <div class="academy-step" data-reveal>
+            <div class="step-marker"></div>
+            <div class="step-content">
+              <h3>Learn by building</h3>
+              <p>Project-based paths that end with a real, working app — not a tutorial you'll forget.</p>
+            </div>
+          </div>
+          <div class="academy-step" data-reveal>
+            <div class="step-marker"></div>
+            <div class="step-content">
+              <h3>AI pair-programming</h3>
+              <p>An AI assistant built into every lesson that helps you write, debug, and understand code.</p>
+            </div>
+          </div>
+          <div class="academy-step" data-reveal>
+            <div class="step-marker"></div>
+            <div class="step-content">
+              <h3>Start from zero</h3>
+              <p>No prerequisites. No gatekeeping. If you have an idea, you can build it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPEN SOURCE / CTA -->
+  <section class="section section-opensource" id="contribute">
+    <div class="container">
+      <div class="opensource-block">
+        <p class="section-label">Open Source</p>
+        <h2 class="section-title">Built in the open.<br><span class="accent">Shaped by the community.</span></h2>
+        <p>Every piece of Injinary is open source — the wallet, the SDK, the marketplace, the academy. We believe the best infrastructure is built together.</p>
+        <div class="opensource-ctas">
+          <a href="https://github.com" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            Star on GitHub
+          </a>
+          <a href="#" class="btn btn-secondary">Read the Docs</a>
+          <a href="#" class="btn btn-secondary">Join Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Injinary</span>
+          <p class="footer-tagline">Open source AI apps, powered by you.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#users">AI Wallet</a>
+            <a href="#marketplace">Marketplace</a>
+            <a href="#academy">Academy</a>
+          </div>
+          <div class="footer-col">
+            <h4>Community</h4>
+            <a href="https://github.com">GitHub</a>
+            <a href="#">Discord</a>
+            <a href="#">Twitter</a>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <a href="#">Documentation</a>
+            <a href="#">SDK Reference</a>
+            <a href="#">Blog</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Injinary. Open source under GPL-3.0 License.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
