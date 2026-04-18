@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace — Injinary</title>
+  <meta name="description" content="Browse open source AI-powered apps that use the Injinary AI Wallet. Discover, try, and contribute.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-placeholder" aria-label="Injinary logo"></span>
+        <span class="logo-text">Injinary</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#problem">Why</a>
+        <a href="index.html#users">For Users</a>
+        <a href="index.html#builders">For Builders</a>
+        <a href="marketplace.html" class="nav-link-active">Marketplace</a>
+        <a href="index.html#academy">Academy</a>
+        <a href="https://github.com/JeanHaiz/injinary-website" class="nav-cta">GitHub</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MARKETPLACE HEADER -->
+  <header class="mp-header">
+    <div class="container">
+      <p class="section-label">Marketplace</p>
+      <h1 class="section-title">Discover AI-powered apps<br><span class="accent">built in the open.</span></h1>
+      <p class="mp-header-sub">Every app here is open source and uses the Injinary AI Wallet — so you stay in control of your AI usage and costs.</p>
+
+      <!-- SEARCH -->
+      <div class="mp-search-wrap">
+        <svg class="mp-search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="mp-search" class="mp-search" placeholder="Search apps..." autocomplete="off">
+      </div>
+
+      <!-- FILTERS -->
+      <div class="mp-filters" id="mp-filters">
+        <button class="tag tag-active" data-category="all">All</button>
+        <button class="tag" data-category="startup">Startup</button>
+        <button class="tag" data-category="writing">Writing</button>
+        <button class="tag" data-category="code">Code</button>
+        <button class="tag" data-category="research">Research</button>
+        <button class="tag" data-category="design">Design</button>
+        <button class="tag" data-category="data">Data</button>
+        <button class="tag" data-category="productivity">Productivity</button>
+        <button class="tag" data-category="education">Education</button>
+        <button class="tag" data-category="creative">Creative</button>
+        <button class="tag" data-category="finance">Finance</button>
+        <button class="tag" data-category="health">Health</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MARKETPLACE GRID -->
+  <section class="mp-section">
+    <div class="container">
+      <div class="mp-grid" id="mp-grid">
+        <!-- Cards rendered by marketplace.js -->
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div class="mp-empty" id="mp-empty" hidden>
+        <p>No apps match your search.</p>
+      </div>
+
+      <!-- ADD YOUR APP CTA -->
+      <div class="mp-contribute">
+        <h3>Built something with Injinary?</h3>
+        <p>Add your app to the marketplace — just open a pull request.</p>
+        <a href="https://github.com/JeanHaiz/injinary-website/tree/main/marketplace#readme" class="btn btn-secondary">Add Your App</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Injinary</span>
+          <p class="footer-tagline">Open source AI apps, powered by you.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="index.html#users">AI Wallet</a>
+            <a href="marketplace.html">Marketplace</a>
+            <a href="index.html#academy">Academy</a>
+          </div>
+          <div class="footer-col">
+            <h4>Community</h4>
+            <a href="https://github.com/JeanHaiz/injinary-website">GitHub</a>
+            <a href="#">Discord</a>
+            <a href="#">Twitter</a>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <a href="#">Documentation</a>
+            <a href="#">SDK Reference</a>
+            <a href="#">Blog</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Injinary. Open source under GPL-3.0 License.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bmc-edit",
+    "name": "BMC Edit",
+    "tagline": "AI-powered business model canvas editor",
+    "description": "A visual tool for creating and iterating on Business Model Canvases, using AI to suggest improvements and identify gaps.",
+    "author": "JeanHaiz",
+    "repo": "https://github.com/JeanHaiz/bmc-edit",
+    "url": "",
+    "category": "startup",
+    "tags": ["startup", "venture", "business-model"],
+    "status": "alpha",
+    "added": "2026-04-19"
+  }
+]
