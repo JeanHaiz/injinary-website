@@ -1,24 +1,62 @@
 /* ============================================
    INJINARY — Design System
-   Placeholder palette — swap CSS vars for brand
+   Forged terracotta on obsidian. Saira Stencil display, Libre Baskerville body.
    ============================================ */
 
+@font-face {
+  font-family: "Saira Stencil";
+  src: url("fonts/SairaStencil-VariableFont_wdth,wght.ttf") format("truetype-variations"),
+       url("fonts/SairaStencil-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Saira Stencil";
+  src: url("fonts/SairaStencil-Italic-VariableFont_wdth,wght.ttf") format("truetype-variations"),
+       url("fonts/SairaStencil-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
-  /* BRAND COLORS — Replace these with your palette */
-  --color-bg:        #0a0a0c;
-  --color-surface:   #111114;
-  --color-surface-2: #1a1a1f;
-  --color-border:    #2a2a32;
-  --color-text:      #e8e6e3;
-  --color-text-dim:  #8a8890;
-  --color-accent:    #c8ff2e;        /* placeholder vibrant accent */
-  --color-accent-dim:#c8ff2e33;
-  --color-highlight: #ff6b35;        /* secondary accent for contrast */
-  --color-danger:    #ff4444;
+  /* SURFACES (dark only) */
+  --color-bg:        #0d1117;
+  --color-surface:   #161b22;
+  --color-surface-2: #1f262e;
+  --color-surface-3: #262d36;
+  --color-border:    #30363d;
+
+  /* TEXT */
+  --color-text:      #e6edf3;
+  --color-text-soft: #cbd5e1;
+  --color-text-dim:  #94a3b8;
+
+  /* BRAND — Injinary Terracotta */
+  --injinary-orange:       #f3774d;
+  --injinary-orange-glow:  #ffc691;
+  --injinary-orange-burnt: #913d26;
+  --injinary-orange-hover: #e26339;
+
+  --color-accent:      var(--injinary-orange);
+  --color-accent-dim:  rgba(243, 119, 77, 0.12);
+  --color-accent-glow: rgba(243, 119, 77, 0.20);
+  --color-highlight:   var(--injinary-orange-glow);
+  --color-danger:      #f43f5e;
 
   /* TYPOGRAPHY */
-  --font-display: 'Outfit', sans-serif;
-  --font-mono:    'DM Mono', monospace;
+  --font-display: "Saira Stencil", Impact, system-ui, sans-serif;
+  --font-body:    "Libre Baskerville", Georgia, "Times New Roman", serif;
+  --font-mono:    "SF Mono", "JetBrains Mono", "Fira Code", monospace;
+
+  /* GRADIENTS */
+  --gradient-primary: linear-gradient(135deg, var(--injinary-orange) 0%, var(--injinary-orange-glow) 100%);
+  --gradient-burnt:   linear-gradient(135deg, var(--injinary-orange-burnt) 0%, var(--injinary-orange) 100%);
+  --gradient-glow:    radial-gradient(ellipse 80% 60% at 50% 0%, var(--color-accent-dim) 0%, transparent 70%);
 
   /* SPACING */
   --space-xs:  0.5rem;
@@ -47,13 +85,18 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(243, 119, 77, 0.10) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(145, 61, 38, 0.10) 0%, transparent 70%),
+    var(--color-bg);
+  background-attachment: fixed;
 }
 
 body {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 400;
   color: var(--color-text);
-  background: var(--color-bg);
+  background: transparent;
   line-height: 1.6;
   overflow-x: hidden;
 }
@@ -89,7 +132,7 @@ img {
 }
 
 .nav.scrolled {
-  background: rgba(10, 10, 12, 0.85);
+  background: rgba(13, 17, 23, 0.85);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--color-border);
 }
@@ -112,18 +155,23 @@ img {
   letter-spacing: -0.02em;
 }
 
-.logo-placeholder {
+.nav-logo-img {
   width: 28px;
   height: 28px;
-  border-radius: 6px;
-  background: var(--color-accent);
-  display: inline-block;
+  filter: drop-shadow(0 0 16px rgba(243, 119, 77, 0.35));
+}
+
+.footer-logo-img {
+  width: 32px;
+  height: 32px;
+  filter: drop-shadow(0 0 16px rgba(243, 119, 77, 0.35));
 }
 
 .logo-text {
   font-family: var(--font-display);
   font-weight: 800;
-  letter-spacing: -0.03em;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
 }
 
 .nav-links {
@@ -279,10 +327,11 @@ img {
 }
 
 .hero-title {
+  font-family: var(--font-display);
   font-size: clamp(2.8rem, 7vw, 5.5rem);
   font-weight: 800;
   line-height: 1.05;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   margin-bottom: var(--space-md);
   animation: fadeSlideUp 0.8s 0.15s var(--ease-out) both;
 }
@@ -342,10 +391,11 @@ img {
 }
 
 .section-title {
+  font-family: var(--font-display);
   font-size: clamp(2rem, 4.5vw, 3.5rem);
   font-weight: 800;
   line-height: 1.1;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
   margin-bottom: var(--space-md);
 }
 
@@ -377,10 +427,11 @@ img {
 }
 
 .problem-title {
+  font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 800;
   line-height: 1.1;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.01em;
 }
 
 .highlight {
@@ -448,9 +499,10 @@ img {
 }
 
 .comparison-price {
+  font-family: var(--font-display);
   font-size: 3.5rem;
   font-weight: 800;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
   margin-bottom: var(--space-sm);
 }
 
@@ -462,6 +514,27 @@ img {
 
 .comparison-after .comparison-price {
   color: var(--color-accent);
+}
+
+.comparison-recipient {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-dim);
+  margin: -0.4rem 0 var(--space-sm);
+  line-height: 1.5;
+}
+
+.comparison-recipient span {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
+
+.comparison-after .comparison-recipient {
+  color: var(--color-text-soft);
 }
 
 .comparison-card ul {
@@ -535,9 +608,10 @@ img {
 }
 
 .feature-card h3 {
-  font-size: 1.15rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   margin-bottom: 0.5rem;
 }
 
@@ -589,9 +663,10 @@ img {
 }
 
 .builder-feature-content h3 {
-  font-size: 1.15rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   margin-bottom: 0.4rem;
 }
 
@@ -783,9 +858,10 @@ img {
 }
 
 .step-content h3 {
-  font-size: 1.1rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   margin-bottom: 0.3rem;
 }
 
@@ -935,22 +1011,23 @@ img {
 .mp-search {
   width: 100%;
   padding: 0.85rem 1rem 0.85rem 3rem;
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: 10px;
   outline: none;
-  transition: border-color 0.25s ease;
-}
-
-.mp-search::placeholder {
-  color: var(--color-text-dim);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .mp-search:focus {
   border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-dim), 0 0 12px var(--color-accent-glow);
+}
+
+.mp-search::placeholder {
+  color: var(--color-text-dim);
 }
 
 /* Filters */
@@ -1026,9 +1103,10 @@ img {
 }
 
 .mp-card-name {
-  font-size: 1.1rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   margin-bottom: 0.3rem;
 }
 
@@ -1069,7 +1147,7 @@ img {
 
 .status-alpha {
   color: var(--color-highlight);
-  background: rgba(255, 107, 53, 0.15);
+  background: rgba(255, 198, 145, 0.15);
 }
 
 .status-beta {
@@ -1129,9 +1207,10 @@ img {
 }
 
 .mp-contribute h3 {
-  font-size: 1.3rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
   margin-bottom: 0.5rem;
 }
 

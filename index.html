@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Injinary — Open Source AI Apps, Powered by You</title>
   <meta name="description" content="Control your AI spending, see real costs, and use or build open source AI-powered apps with full transparency.">
+  <link rel="icon" type="image/png" href="logos/Injinary dark logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +17,7 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <a href="#" class="nav-logo">
-        <span class="logo-placeholder" aria-label="Injinary logo"><!-- logo goes here --></span>
+        <img src="logos/Injinary dark logo.png" alt="Injinary" class="nav-logo-img">
         <span class="logo-text">Injinary</span>
       </a>
       <div class="nav-links">
@@ -67,7 +68,7 @@
         </div>
         <div class="problem-body">
           <p>Most "AI-powered" SaaS apps are thin wrappers around the same APIs you could call yourself — but they hide that behind a subscription. You can't see what AI calls are being made, what they actually cost, or whether you're paying 10x markup for a prompt and a text box.</p>
-          <p class="problem-solution">Injinary makes AI costs <strong>transparent</strong>. Your wallet shows you the real cost of every AI request, in real time. And because apps are open source, there's nowhere to hide.</p>
+          <p class="problem-solution">Injinary makes AI costs <strong>transparent</strong>. Your wallet pays your AI provider directly — <strong>Injinary never touches your money</strong> — and shows you the real cost of every request in real time. And because apps are open source, there's nowhere to hide.</p>
         </div>
       </div>
     </div>
@@ -80,6 +81,7 @@
         <div class="comparison-card comparison-before">
           <div class="comparison-label">Typical SaaS</div>
           <div class="comparison-price">$30<span>/mo</span></div>
+          <p class="comparison-recipient">to a SaaS company<br><span>(who keeps most of it)</span></p>
           <ul>
             <li>Hidden AI costs</li>
             <li>Opaque API usage</li>
@@ -91,6 +93,7 @@
         <div class="comparison-card comparison-after">
           <div class="comparison-label">With Injinary</div>
           <div class="comparison-price">~$2<span>/mo</span></div>
+          <p class="comparison-recipient">to your AI provider<br><span>(Injinary takes $0)</span></p>
           <ul>
             <li>Real provider prices</li>
             <li>Every request visible</li>
@@ -107,7 +110,7 @@
     <div class="container">
       <p class="section-label">For Users</p>
       <h2 class="section-title">See what AI actually costs.<br><span class="accent">Pay only that.</span></h2>
-      <p class="section-intro">Your AI Wallet connects directly to providers like OpenAI and Anthropic — at their prices, not a middleman's. When an app makes an AI request, you see exactly what it costs before it runs.</p>
+      <p class="section-intro">Your AI Wallet connects your own provider keys (OpenAI, Anthropic, and more) directly to the apps you use. You pay the provider at their list price — Injinary takes no cut, no markup, no subscription. When an app makes a request, you see exactly what it costs before it runs.</p>
       <a href="https://github.com/JeanHaiz/injinary-wallet" class="btn btn-secondary" style="margin-bottom: var(--space-md);">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
         Get the Wallet on GitHub
@@ -118,7 +121,7 @@
             <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M16 10v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
           </div>
           <h3>Real costs, not markup</h3>
-          <p>Pay provider prices directly. No subscriptions hiding a 15x markup.</p>
+          <p>Pay your AI provider directly at list price. No middleman, no subscription hiding a 15x markup.</p>
         </div>
         <div class="feature-card" data-reveal>
           <div class="feature-icon">
@@ -284,7 +287,10 @@
     <div class="container">
       <div class="footer-inner">
         <div class="footer-brand">
-          <span class="logo-text">Injinary</span>
+          <a href="#" class="nav-logo">
+            <img src="logos/Injinary dark logo.png" alt="Injinary" class="footer-logo-img">
+            <span class="logo-text">Injinary</span>
+          </a>
           <p class="footer-tagline">Open source AI apps, powered by you.</p>
         </div>
         <div class="footer-links">
