@@ -50,13 +50,15 @@
     grid.innerHTML = filtered.map(function (app) {
       var initial = app.name.charAt(0).toUpperCase();
       var statusClass = 'status-' + app.status;
-      var href = app.url || app.repo;
       var tagsHtml = app.tags.map(function (t) {
         return '<span class="mp-card-tag">' + escapeHtml(t) + '</span>';
       }).join('');
+      var openAppHtml = app.url
+        ? '<button type="button" class="mp-card-open" data-url="' + escapeHtml(app.url) + '">Open app ↗</button>'
+        : '';
 
       return (
-        '<a href="' + escapeHtml(href) + '" class="mp-card" target="_blank" rel="noopener noreferrer">' +
+        '<a href="' + escapeHtml(app.repo) + '" class="mp-card" target="_blank" rel="noopener noreferrer">' +
           '<div class="mp-card-icon">' +
             '<span class="mp-card-initial">' + initial + '</span>' +
           '</div>' +
@@ -67,6 +69,7 @@
               '<span class="mp-card-category">' + escapeHtml(app.category) + '</span>' +
               '<span class="mp-card-status ' + statusClass + '">' + escapeHtml(app.status) + '</span>' +
               '<span class="mp-card-author">by ' + escapeHtml(app.author) + '</span>' +
+              openAppHtml +
             '</div>' +
             '<div class="mp-card-tags">' + tagsHtml + '</div>' +
           '</div>' +
@@ -74,6 +77,15 @@
       );
     }).join('');
   }
+
+  // --- Open-app button (inside card, must not trigger card link) ---
+  grid.addEventListener('click', function (e) {
+    var btn = e.target.closest('.mp-card-open');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    window.open(btn.getAttribute('data-url'), '_blank', 'noopener,noreferrer');
+  });
 
   // --- Filter by category ---
   if (filtersContainer) {

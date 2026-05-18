@@ -264,6 +264,12 @@ img {
   transform: translateY(-2px);
 }
 
+.user-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
 /* ============================================
    HERO
    ============================================ */
@@ -307,7 +313,7 @@ img {
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 800px;
+  max-width: 960px;
 }
 
 .hero-badge {
@@ -328,11 +334,12 @@ img {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  font-size: clamp(2.4rem, 5.6vw, 4.6rem);
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.01em;
   margin-bottom: var(--space-md);
+  white-space: nowrap;
   animation: fadeSlideUp 0.8s 0.15s var(--ease-out) both;
 }
 
@@ -344,9 +351,17 @@ img {
   font-size: 1.15rem;
   color: var(--color-text-dim);
   line-height: 1.7;
-  max-width: 600px;
+  max-width: 640px;
   margin: 0 auto var(--space-lg);
   animation: fadeSlideUp 0.8s 0.3s var(--ease-out) both;
+}
+
+.hero-sub-line {
+  display: block;
+}
+
+.hero-sub-line + .hero-sub-line {
+  margin-top: 0.6rem;
 }
 
 .hero-ctas {
@@ -409,6 +424,82 @@ img {
 
 .accent {
   color: var(--color-accent);
+}
+
+.section-note {
+  font-size: 0.95rem;
+  color: var(--color-text-soft);
+  line-height: 1.7;
+  max-width: 640px;
+  margin: calc(var(--space-md) * -1) 0 var(--space-lg);
+  padding: 1rem 1.2rem;
+  border-left: 2px solid var(--color-accent);
+  background: var(--color-accent-dim);
+  border-radius: 0 8px 8px 0;
+}
+
+.section-note strong {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+/* How it works — 3-step block */
+.how-it-works {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  counter-reset: step;
+}
+
+.how-it-works li {
+  position: relative;
+  padding: var(--space-sm) var(--space-sm) var(--space-sm) 4rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: border-color 0.3s ease;
+}
+
+.how-it-works li:hover {
+  border-color: var(--color-accent);
+}
+
+.how-step-num {
+  position: absolute;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--color-accent-dim);
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.how-it-works h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin-bottom: 0.4rem;
+}
+
+.how-it-works p {
+  font-size: 0.9rem;
+  color: var(--color-text-dim);
+  line-height: 1.5;
 }
 
 /* ============================================
@@ -1170,6 +1261,26 @@ img {
   color: var(--color-text-dim);
 }
 
+.mp-card-open {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  background: transparent;
+  border: 1px solid var(--color-accent);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.mp-card-open:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
 .mp-card-tags {
   display: flex;
   flex-wrap: wrap;
@@ -1273,6 +1384,10 @@ img {
     grid-template-columns: 1fr;
   }
 
+  .how-it-works {
+    grid-template-columns: 1fr;
+  }
+
   .comparison-grid {
     flex-direction: column;
   }
@@ -1331,6 +1446,7 @@ img {
 
   .hero-title {
     font-size: 2.4rem;
+    white-space: normal;
   }
 
   .footer-inner {
